@@ -8,4 +8,4 @@ https://rickandmortyapi.com/api/character?page=1
 -We disable the buttons when page reaches a certain number
 
 ## Live site
-https://ijbanks.github.io/character-pages
+https://ijbanks.github.io/character-pages/
